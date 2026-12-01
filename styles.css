@@ -260,6 +260,10 @@ section {
   text-align: center;
 }
 
+.venue-info h3 {
+  text-align: center;
+}
+
 .trip-planners {
   display: flex;
   flex-wrap: wrap;
